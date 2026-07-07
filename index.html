@@ -13,22 +13,22 @@
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="YoWhereTravel home">
-        <span class="brand-mark">YW</span>
-        <span>YoWhereTravel</span>
+        <span class="brand-word brand-word-accent">YoWhere</span><span class="brand-word">Travel</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#trips">Trips</a>
+        <a href="#inspiration">Inspiration</a>
         <a href="#planning">Planning</a>
         <a href="#service">Service</a>
-        <a href="#prepare">Prepare</a>
         <a href="#contact">Contact</a>
       </nav>
       <a class="header-cta" href="#contact">Plan My Trip</a>
     </header>
 
     <main id="top">
-      <section class="hero">
+      <section class="hero reveal-section">
         <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
         <div class="hero-content">
           <div class="hero-brand-lockup" aria-label="看视界 YoWhereTravel">
             <div class="hero-chinese-mark">
@@ -43,31 +43,68 @@
             <span>China Your Way</span>
           </h1>
           <p>
-            Private China journeys for Singapore and Malaysia travelers, with
-            Guizhou cycling, Yunnan culture, Chengdu family escapes and flexible local planning.
+            Private cycling journeys in Yunnan, Guizhou and beyond—
+            designed for Singapore &amp; Malaysia travelers.
           </p>
           <div class="hero-actions">
             <a class="btn primary" href="#contact">Plan My Trip</a>
             <a class="btn secondary" href="#trips">View Featured Trips</a>
           </div>
+          <div class="hero-proof" aria-label="Planning strengths">
+            <div>
+              <span class="proof-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 21s6-5.2 6-11a6 6 0 0 0-12 0c0 5.8 6 11 6 11Z" />
+                  <circle cx="12" cy="10" r="2.3" />
+                </svg>
+              </span>
+              <span>China-focused local team</span>
+            </div>
+            <div>
+              <span class="proof-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="6" cy="7" r="2.3" />
+                  <circle cx="17" cy="5" r="2.3" />
+                  <circle cx="18" cy="17" r="2.3" />
+                  <path d="M8.1 6.6 14.8 5.4M7.8 8.8l8.2 6.7" />
+                </svg>
+              </span>
+              <span>Flexible routes, no fixed packages</span>
+            </div>
+            <div>
+              <span class="proof-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 13v-2a7 7 0 0 1 14 0v2" />
+                  <path d="M5 13h3v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2ZM19 13h-3v6h3a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2Z" />
+                  <path d="M15 19c-.8 1-1.8 1.5-3 1.5" />
+                </svg>
+              </span>
+              <span>Clear pre-trip support</span>
+            </div>
+          </div>
         </div>
-        <div class="hero-panel" aria-label="Trip planning highlights">
-          <div>
-            <strong>5</strong>
-            <span>featured routes</span>
-          </div>
-          <div>
-            <strong>EN / CN</strong>
-            <span>easy communication</span>
-          </div>
-          <div>
-            <strong>Private</strong>
-            <span>family, couple &amp; small group trips</span>
-          </div>
+        <div class="hero-panel" aria-label="Popular routes">
+          <p>Popular routes</p>
+          <a href="#trips" data-trip-jump="guizhou">
+            <span class="route-number">01</span>
+            <strong>Guizhou Cycling</strong>
+            <em>5-7 days</em>
+          </a>
+          <a href="#trips" data-trip-jump="yunnan">
+            <span class="route-number">02</span>
+            <strong>Yunnan Culture</strong>
+            <em>6-8 days</em>
+          </a>
+          <a href="#trips" data-trip-jump="chengdu">
+            <span class="route-number">03</span>
+            <strong>Chengdu Family</strong>
+            <em>4-6 days</em>
+          </a>
+          <a class="view-all-routes" href="#trips">View all routes</a>
         </div>
       </section>
 
-      <section class="intro">
+      <section class="intro reveal-section">
         <p>
           Designed for travelers who want China to feel easier before they arrive:
           route planning, hotels, transport, local guides, tickets and travel-prep
@@ -75,7 +112,7 @@
         </p>
       </section>
 
-      <section class="trust-strip" aria-label="Why travelers choose us">
+      <section class="trust-strip reveal-section" aria-label="Why travelers choose us">
         <div>
           <strong>For Singapore &amp; Malaysia</strong>
           <span>Clear pre-trip support for overseas travelers entering China.</span>
@@ -90,10 +127,53 @@
         </div>
       </section>
 
-      <section class="section" id="trips">
+      <section class="section inspiration-section reveal-section" id="inspiration">
+        <div class="inspiration-layout">
+          <div class="inspiration-copy">
+            <span class="section-line">Get inspired for China</span>
+            <h2>Get Inspired for China</h2>
+            <p>Ride through dramatic landscapes, timeless towns, food streets and village roads. Start exploring ideas for your next private China journey.</p>
+            <a class="btn outline-dark" href="#trips">Explore Inspiration</a>
+          </div>
+          <div class="inspiration-grid">
+            <article class="inspiration-card image-tile cycling" data-tags="cycling guizhou active first-time" data-trip-jump="guizhou" tabindex="0">
+              <span class="inspiration-kicker">Cycling</span>
+              <h3>Guizhou Roads</h3>
+              <p>Quiet roads, karst views and supported active days.</p>
+              <a href="#trips" data-trip-jump="guizhou">View route</a>
+            </article>
+            <article class="inspiration-card image-tile culture" data-tags="first-time culture yunnan" data-trip-jump="yunnan" tabindex="0">
+              <span class="inspiration-kicker">Culture</span>
+              <h3>Old Towns</h3>
+              <p>Yunnan culture, mountain views and first-time China pacing.</p>
+              <a href="#trips" data-trip-jump="yunnan">See Yunnan</a>
+            </article>
+            <article class="inspiration-card image-tile food" data-tags="family chengdu first-time" data-trip-jump="chengdu" tabindex="0">
+              <span class="inspiration-kicker">Local Food</span>
+              <h3>Chengdu</h3>
+              <p>Pandas, teahouses, snacks and family-friendly rhythm.</p>
+              <a href="#trips" data-trip-jump="chengdu">See Chengdu</a>
+            </article>
+            <article class="inspiration-card image-tile nature" data-tags="beach hainan family slow" data-trip-jump="hainan" tabindex="0">
+              <span class="inspiration-kicker">Nature</span>
+              <h3>Warm Reset</h3>
+              <p>Island, lake and nature days when the group needs rest.</p>
+              <a href="#trips" data-trip-jump="hainan">See Hainan</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section trips-section reveal-section" id="trips">
         <div class="section-heading">
-          <h2>Featured Trips</h2>
-          <p>Five clear products to start with. Each can be adjusted by travel month, group size and comfort level.</p>
+          <div>
+            <span class="section-line">Featured trips</span>
+            <h2>Featured Trips</h2>
+          </div>
+          <div class="trip-arrows" aria-hidden="true">
+            <span>&larr;</span>
+            <span>&rarr;</span>
+          </div>
         </div>
         <div class="trip-grid">
           <article class="trip-card yunnan">
@@ -164,7 +244,7 @@
         </div>
       </section>
 
-      <section class="planning" id="planning">
+      <section class="planning reveal-section" id="planning">
         <div class="planning-copy">
           <h2>Professional travel planners tailor the itinerary with you.</h2>
           <p>
@@ -196,7 +276,7 @@
         </div>
       </section>
 
-      <section class="service-band" id="service">
+      <section class="service-band reveal-section" id="service">
         <div>
           <h2>Simple, Private Trip Planning</h2>
           <p>
@@ -224,20 +304,7 @@
         </div>
       </section>
 
-      <section class="prepare" id="prepare">
-        <div class="section-heading">
-          <h2>Before You Fly</h2>
-          <p>Helpful support for overseas visitors entering China from Singapore or Malaysia.</p>
-        </div>
-        <div class="prepare-grid">
-          <div>Visa document checklist</div>
-          <div>Alipay &amp; WeChat Pay setup tips</div>
-          <div>High-speed rail and domestic flight planning</div>
-          <div>Family, senior and dietary preference notes</div>
-        </div>
-      </section>
-
-      <section class="about-section" id="about">
+      <section class="about-section reveal-section" id="about">
         <div class="about-media"></div>
         <div class="about-copy">
           <h2>About YoWhereTravel</h2>
@@ -252,7 +319,7 @@
         </div>
       </section>
 
-      <section class="social-section">
+      <section class="social-section reveal-section">
         <div class="section-heading">
           <h2>Follow Our Travel Stories</h2>
           <p>Get a better feel for our brand, routes and travel style through social media.</p>
@@ -281,7 +348,7 @@
         </div>
       </section>
 
-      <section class="contact-section" id="contact">
+      <section class="contact-section reveal-section" id="contact">
         <div class="contact-copy">
           <h2>Tell us where you want to go.</h2>
           <p>
@@ -340,7 +407,7 @@
         <button class="modal-close" type="button" data-close-modal aria-label="Close itinerary">Close</button>
         <div class="modal-gallery">
           <button class="gallery-control prev" type="button" aria-label="Previous image">‹</button>
-          <img id="modalImage" src="./assets/hero-cycling-guizhou.png" alt="" />
+          <img id="modalImage" src="./assets/concept-hero-cycling.png" alt="" />
           <button class="gallery-control next" type="button" aria-label="Next image">›</button>
         </div>
         <div class="modal-copy">
@@ -355,6 +422,8 @@
     </div>
 
     <script>
+      document.documentElement.classList.add("js-ready");
+
       const form = document.querySelector("#inquiryForm");
       form.addEventListener("submit", (event) => {
         event.preventDefault();
@@ -370,13 +439,63 @@
         window.open(`https://wa.me/6580844010?text=${encodeURIComponent(message)}`, "_blank");
       });
 
+      const header = document.querySelector(".site-header");
+      const heroBg = document.querySelector(".hero-bg");
+      const revealSections = document.querySelectorAll(".reveal-section");
+      const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+      function revealPassedSections() {
+        revealSections.forEach((section) => {
+          if (section.classList.contains("is-visible")) return;
+          const box = section.getBoundingClientRect();
+          if (box.top < window.innerHeight * 0.88) {
+            section.classList.add("is-visible");
+          }
+        });
+      }
+
+      function syncHeaderAndHero() {
+        const scrollY = window.scrollY || 0;
+        header.classList.toggle("scrolled", scrollY > 32);
+        if (heroBg && !motionQuery.matches) {
+          heroBg.style.setProperty("--hero-shift", `${Math.min(scrollY * 0.12, 70)}px`);
+        }
+        revealPassedSections();
+      }
+
+      syncHeaderAndHero();
+      window.addEventListener("scroll", syncHeaderAndHero, { passive: true });
+      window.addEventListener("load", () => {
+        if (window.location.hash) {
+          const target = document.querySelector(window.location.hash);
+          if (target) target.scrollIntoView();
+        }
+        syncHeaderAndHero();
+        setTimeout(syncHeaderAndHero, 260);
+      });
+
+      if ("IntersectionObserver" in window && !motionQuery.matches) {
+        const revealObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.16 });
+
+        revealSections.forEach((section) => revealObserver.observe(section));
+      } else {
+        revealSections.forEach((section) => section.classList.add("is-visible"));
+      }
+
       const trips = {
         yunnan: {
           title: "Yunnan Scenic & Culture Journey",
           meta: "6-8 days · Private · Culture & scenery",
           price: "Estimated from SGD 1,280 / person",
           description: "A gentle first-time China route through old towns, mountain views and local culture.",
-          images: ["./assets/hero-china-journey.png", "./assets/about-china-collage.png"],
+          images: ["./assets/concept-yunnan-town.png", "./assets/concept-hero-cycling.png"],
           itinerary: ["Arrive in Lijiang and adjust to the altitude", "Visit Dali old town, Erhai Lake and local markets", "Continue toward Shangri-La for mountain scenery and Tibetan culture", "Customize hotels, pace and guide needs before final quote"]
         },
         chengdu: {
@@ -384,7 +503,7 @@
           meta: "4-6 days · Family · Easy pace",
           price: "Estimated from SGD 980 / person",
           description: "A relaxed family-friendly trip with pandas, food, teahouse culture and optional nature extensions.",
-          images: ["./assets/chengdu-travel.png", "./assets/about-china-collage.png"],
+          images: ["./assets/concept-chengdu-food.png", "./assets/concept-yunnan-town.png"],
           itinerary: ["Start with Chengdu city, teahouse culture and Sichuan food", "Plan a panda-themed family day", "Add Dujiangyan, Qingcheng Mountain or Jiuzhaigou if time allows", "Adjust activities for children, seniors and dietary preferences"]
         },
         hangzhou: {
@@ -392,7 +511,7 @@
           meta: "3-5 days · Slow travel · Tea culture",
           price: "Estimated from SGD 760 / person",
           description: "A calm Jiangnan route for travelers who like lakes, tea fields and slower premium days.",
-          images: ["./assets/about-china-collage.png", "./assets/hero-china-journey.png"],
+          images: ["./assets/concept-yunnan-town.png", "./assets/concept-hainan-nature.png"],
           itinerary: ["Walk around West Lake with a flexible private guide", "Visit tea villages and seasonal gardens", "Add nearby water towns or Shanghai extension", "Choose boutique, premium or family-friendly hotel style"]
         },
         hainan: {
@@ -400,7 +519,7 @@
           meta: "4-7 days · Beach holiday · Family friendly",
           price: "Estimated from SGD 920 / person",
           description: "A warm-weather island plan for easy holidays, beach resorts and slower family pacing.",
-          images: ["./assets/about-china-collage.png", "./assets/hero-china-journey.png"],
+          images: ["./assets/concept-hainan-nature.png", "./assets/concept-yunnan-town.png"],
           itinerary: ["Choose Sanya, Haikou or a mixed island route", "Match beach resort level with budget and group style", "Add coastal food, local markets and light nature stops", "Plan airport transfer, private car and family timing"]
         },
         guizhou: {
@@ -408,7 +527,7 @@
           meta: "5-7 days · Cycling · Outdoor route",
           price: "Estimated from SGD 1,380 / person",
           description: "A more distinctive outdoor product with quiet roads, karst scenery, villages and active discovery.",
-          images: ["./assets/hero-cycling-guizhou.png", "./assets/about-china-collage.png"],
+          images: ["./assets/concept-hero-cycling.png", "./assets/concept-yunnan-town.png"],
           itinerary: ["Confirm riding level, bike needs and daily distance", "Cycle quiet scenic roads through karst mountains and villages", "Build in support vehicle, guide and photo stops", "Adjust route difficulty for couples, friends or small groups"]
         }
       };
@@ -460,6 +579,45 @@
       document.querySelector(".gallery-control.prev").addEventListener("click", () => {
         activeImageIndex = (activeImageIndex - 1 + activeTrip.images.length) % activeTrip.images.length;
         renderModal();
+      });
+
+      const inspirationFilters = document.querySelectorAll("[data-filter]");
+      const inspirationCards = document.querySelectorAll(".inspiration-card");
+
+      inspirationFilters.forEach((button) => {
+        button.addEventListener("click", () => {
+          const activeFilter = button.dataset.filter;
+
+          inspirationFilters.forEach((item) => {
+            const isActive = item === button;
+            item.classList.toggle("active", isActive);
+            item.setAttribute("aria-pressed", String(isActive));
+          });
+
+          inspirationCards.forEach((card) => {
+            const tags = (card.dataset.tags || "").split(" ");
+            card.hidden = activeFilter !== "all" && !tags.includes(activeFilter);
+          });
+        });
+      });
+
+      document.querySelectorAll("[data-trip-jump]").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (!link.matches("a")) {
+            window.location.hash = "trips";
+          }
+          const targetButton = document.querySelector(`[data-trip="${link.dataset.tripJump}"]`);
+          if (targetButton) {
+            setTimeout(() => targetButton.focus(), 180);
+          }
+        });
+
+        link.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            link.click();
+          }
+        });
       });
 
       const initialTrip = new URLSearchParams(window.location.search).get("trip");
