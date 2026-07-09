@@ -4,7 +4,7 @@
   "main": "worker.js",
   "compatibility_date": "2026-07-08",
   "assets": {
-    "directory": ".",
+    "directory": "./site",
     "binding": "ASSETS"
   }
 }
