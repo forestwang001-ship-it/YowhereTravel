@@ -6,7 +6,7 @@
     <title>YoWhereTravel | China Cycling & Private Journeys</title>
     <meta
       name="description"
-      content="Private China trips for Singapore and Malaysia travelers, featuring Yunnan, Chengdu, Hangzhou, Hainan and Guizhou cycling journeys."
+      content="Private China journeys for travelers worldwide, featuring Yunnan, Chengdu, Hangzhou, Hainan and Guizhou cycling journeys."
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -44,7 +44,7 @@
           </h1>
           <p>
             Private cycling journeys in Yunnan, Guizhou and beyond—
-            designed for Singapore &amp; Malaysia travelers.
+            designed for travelers who want flexible local planning.
           </p>
           <div class="hero-actions">
             <a class="btn primary" href="#contact">Plan My Trip</a>
@@ -114,8 +114,8 @@
 
       <section class="trust-strip reveal-section" aria-label="Why travelers choose us">
         <div>
-          <strong>For Singapore &amp; Malaysia</strong>
-          <span>Clear pre-trip support for overseas travelers entering China.</span>
+          <strong>For international travelers</strong>
+          <span>Clear pre-trip support for overseas visitors entering China.</span>
         </div>
         <div>
           <strong>No fixed package pressure</strong>
@@ -309,7 +309,7 @@
         <div class="about-copy">
           <h2>About YoWhereTravel</h2>
           <p>
-            看视界 YoWhereTravel helps Singapore and Malaysia travelers discover China
+            看视界 YoWhereTravel helps travelers discover China
             through private journeys, outdoor experiences and flexible local planning.
           </p>
           <p>
@@ -353,9 +353,10 @@
           <h2>Tell us where you want to go.</h2>
           <p>
             Send a few details and we will suggest a route direction, trip length and
-            next steps. Replace the WhatsApp number with your real number before launch.
+            next steps. We use your details only to respond to this inquiry unless
+            you separately choose to receive updates.
           </p>
-          <a class="whatsapp" href="https://wa.me/6580844010" target="_blank" rel="noreferrer">
+          <a class="whatsapp" href="#contact" data-whatsapp-gate data-whatsapp-message="Hi, I would like to plan a private China trip.">
             WhatsApp Us
           </a>
         </div>
@@ -365,8 +366,8 @@
             <input name="name" type="text" placeholder="Your name" required />
           </label>
           <label>
-            WhatsApp
-            <input name="phone" type="tel" placeholder="+65 / +60 ..." required />
+            WhatsApp / phone
+            <input name="phone" type="tel" placeholder="Include country code" required />
           </label>
           <label>
             Interested trip
@@ -387,6 +388,15 @@
             Notes
             <textarea name="notes" placeholder="Group size, travel style, cities you like..."></textarea>
           </label>
+          <label class="pdpa-consent wide">
+            <input id="pdpaConsent" name="pdpaConsent" type="checkbox" required />
+            <span>
+              I agree that YoWhereTravel may collect and use my name, phone number and trip details to respond to this inquiry via WhatsApp. I understand I can ask for my details to be removed and that I will not receive marketing messages unless I separately consent.
+            </span>
+          </label>
+          <p class="pdpa-note wide">
+            PDPA notice: your information is used for trip consultation and follow-up related to this request.
+          </p>
           <button class="btn primary wide" type="submit">Send Inquiry</button>
         </form>
       </section>
@@ -394,10 +404,10 @@
 
     <footer>
       <span>看视界 YoWhereTravel</span>
-      <span>Private China travel planning for Singapore &amp; Malaysia travelers.</span>
+      <span>Private China travel planning for travelers worldwide.</span>
     </footer>
 
-    <a class="floating-whatsapp" href="https://wa.me/6580844010" target="_blank" rel="noreferrer">
+    <a class="floating-whatsapp" href="#contact" data-whatsapp-gate data-whatsapp-message="Hi, I would like to plan a private China trip.">
       WhatsApp
     </a>
 
@@ -416,7 +426,7 @@
           <p id="tripModalDescription"></p>
           <div class="modal-price" id="tripModalPrice"></div>
           <ol id="tripModalItinerary"></ol>
-          <a class="btn primary" id="tripModalWhatsapp" href="https://wa.me/6580844010" target="_blank" rel="noreferrer">Ask on WhatsApp</a>
+          <a class="btn primary" id="tripModalWhatsapp" href="#contact" data-whatsapp-gate>Ask on WhatsApp</a>
         </div>
       </article>
     </div>
@@ -425,8 +435,42 @@
       document.documentElement.classList.add("js-ready");
 
       const form = document.querySelector("#inquiryForm");
+      const pdpaConsent = document.querySelector("#pdpaConsent");
+      const whatsappNumber = "6580844010";
+
+      function buildWhatsAppUrl(message) {
+        return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      }
+
+      function requestPdpaConsent() {
+        const contact = document.querySelector("#contact");
+        if (contact) contact.scrollIntoView({ behavior: "smooth", block: "center" });
+        if (pdpaConsent) {
+          pdpaConsent.closest(".pdpa-consent")?.classList.add("pdpa-attention");
+          pdpaConsent.focus({ preventScroll: true });
+          pdpaConsent.reportValidity();
+        }
+      }
+
+      function openWhatsAppWithConsent(message) {
+        if (!pdpaConsent?.checked) {
+          requestPdpaConsent();
+          return;
+        }
+        window.open(buildWhatsAppUrl(message), "_blank", "noopener");
+      }
+
+      pdpaConsent?.addEventListener("change", () => {
+        pdpaConsent.closest(".pdpa-consent")?.classList.remove("pdpa-attention");
+      });
+
       form.addEventListener("submit", (event) => {
         event.preventDefault();
+        event.stopImmediatePropagation();
+        if (!pdpaConsent?.checked) {
+          requestPdpaConsent();
+          return;
+        }
         const data = new FormData(form);
         const message = [
           "Hi, I would like to plan a private China trip.",
@@ -434,9 +478,18 @@
           `WhatsApp: ${data.get("phone")}`,
           `Interested trip: ${data.get("trip")}`,
           `Travel month: ${data.get("month") || "Not sure yet"}`,
-          `Notes: ${data.get("notes") || "No notes yet"}`
+          `Notes: ${data.get("notes") || "No notes yet"}`,
+          "PDPA consent: yes - inquiry response only"
         ].join("\\n");
-        window.open(`https://wa.me/6580844010?text=${encodeURIComponent(message)}`, "_blank");
+        openWhatsAppWithConsent(message);
+      });
+
+      document.addEventListener("click", (event) => {
+        const gate = event.target.closest("[data-whatsapp-gate]");
+        if (!gate) return;
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        openWhatsAppWithConsent(gate.dataset.whatsappMessage || "Hi, I would like to plan a private China trip.");
       });
 
       const header = document.querySelector(".site-header");
@@ -559,7 +612,9 @@
         modalDescription.textContent = activeTrip.description;
         modalPrice.textContent = activeTrip.price + " · final quote depends on season and group size";
         modalItinerary.innerHTML = activeTrip.itinerary.map((item) => `<li>${item}</li>`).join("");
-        modalWhatsapp.href = `https://wa.me/6580844010?text=${encodeURIComponent(`Hi, I would like to ask about ${activeTrip.title}.`)}`;
+        modalWhatsapp.href = "#contact";
+        modalWhatsapp.dataset.whatsappGate = "";
+        modalWhatsapp.dataset.whatsappMessage = `Hi, I would like to ask about ${activeTrip.title}.`;
       }
 
       document.querySelectorAll("[data-trip]").forEach((button) => {

@@ -114,10 +114,37 @@
   }
 
   function updateContactLinks() {
-    const number = siteContent.whatsappNumber || "6580844010";
     $$(".whatsapp, .floating-whatsapp").forEach((link) => {
-      link.href = `https://wa.me/${number}`;
+      link.href = "#contact";
+      link.dataset.whatsappGate = "";
+      if (!link.dataset.whatsappMessage) {
+        link.dataset.whatsappMessage = "Hi, I would like to plan a private China trip.";
+      }
     });
+  }
+
+  function whatsappUrl(message) {
+    return `https://wa.me/${siteContent.whatsappNumber || "6580844010"}?text=${encodeURIComponent(message)}`;
+  }
+
+  function requestPdpaConsent() {
+    const consent = $("#pdpaConsent");
+    const contact = $("#contact");
+    if (contact) contact.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (consent) {
+      consent.closest(".pdpa-consent")?.classList.add("pdpa-attention");
+      consent.focus({ preventScroll: true });
+      consent.reportValidity();
+    }
+  }
+
+  function openWhatsAppWithConsent(message) {
+    const consent = $("#pdpaConsent");
+    if (!consent?.checked) {
+      requestPdpaConsent();
+      return;
+    }
+    window.open(whatsappUrl(message), "_blank", "noopener");
   }
 
   function tripById(id) {
@@ -142,7 +169,9 @@
     modalDescription.textContent = activeTrip.description;
     modalPrice.textContent = `${activeTrip.price} | final quote depends on season and group size`;
     modalItinerary.innerHTML = activeTrip.itinerary.map((item) => `<li>${escapeHtml(item)}</li>`).join("");
-    modalWhatsapp.href = `https://wa.me/${siteContent.whatsappNumber || "6580844010"}?text=${encodeURIComponent(`Hi, I would like to ask about ${activeTrip.title}.`)}`;
+    modalWhatsapp.href = "#contact";
+    modalWhatsapp.dataset.whatsappGate = "";
+    modalWhatsapp.dataset.whatsappMessage = `Hi, I would like to ask about ${activeTrip.title}.`;
   }
 
   function openTrip(id) {
@@ -166,6 +195,10 @@
     if (form) {
       form.addEventListener("submit", (event) => {
         event.preventDefault();
+        if (!$("#pdpaConsent")?.checked) {
+          requestPdpaConsent();
+          return;
+        }
         const data = new FormData(form);
         const message = [
           "Hi, I would like to plan a private China trip.",
@@ -173,13 +206,25 @@
           `WhatsApp: ${data.get("phone")}`,
           `Interested trip: ${data.get("trip")}`,
           `Travel month: ${data.get("month") || "Not sure yet"}`,
-          `Notes: ${data.get("notes") || "No notes yet"}`
+          `Notes: ${data.get("notes") || "No notes yet"}`,
+          "PDPA consent: yes - inquiry response only"
         ].join("\n");
-        window.open(`https://wa.me/${siteContent.whatsappNumber || "6580844010"}?text=${encodeURIComponent(message)}`, "_blank");
+        openWhatsAppWithConsent(message);
       });
     }
 
+    $("#pdpaConsent")?.addEventListener("change", (event) => {
+      event.currentTarget.closest(".pdpa-consent")?.classList.remove("pdpa-attention");
+    });
+
     document.addEventListener("click", (event) => {
+      const whatsappGate = event.target.closest("[data-whatsapp-gate]");
+      if (whatsappGate) {
+        event.preventDefault();
+        openWhatsAppWithConsent(whatsappGate.dataset.whatsappMessage || "Hi, I would like to plan a private China trip.");
+        return;
+      }
+
       const detail = event.target.closest("[data-trip]");
       if (detail) {
         openTrip(detail.dataset.trip);
