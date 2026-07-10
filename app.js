@@ -160,7 +160,7 @@
     const modalPrice = $("#tripModalPrice");
     const modalItinerary = $("#tripModalItinerary");
     const modalWhatsapp = $("#tripModalWhatsapp");
-    const images = activeTrip.images?.length ? activeTrip.images : ["./assets/hero-cycling-guizhou.png"];
+    const images = activeTrip.images?.length ? activeTrip.images : ["./assets/hero-cycling-guizhou.webp"];
 
     modalImage.src = images[activeImageIndex];
     modalImage.alt = activeTrip.title;

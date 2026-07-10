@@ -19,7 +19,7 @@
       "meta": "6-8 days | Private | Culture & scenery",
       "price": "Estimated from SGD 1,280 / person",
       "description": "A gentle first-time China route through old towns, mountain views and local culture.",
-      "images": ["./assets/hero-china-journey.png", "./assets/about-china-collage.png"],
+      "images": ["./assets/hero-china-journey.webp", "./assets/about-china-collage.webp"],
       "itinerary": [
         "Arrive in Lijiang and adjust to the altitude",
         "Visit Dali old town, Erhai Lake and local markets",
@@ -36,7 +36,7 @@
       "meta": "4-6 days | Family | Easy pace",
       "price": "Estimated from SGD 980 / person",
       "description": "A relaxed family-friendly trip with pandas, food, teahouse culture and optional nature extensions.",
-      "images": ["./assets/chengdu-travel.png", "./assets/about-china-collage.png"],
+      "images": ["./assets/chengdu-travel.webp", "./assets/about-china-collage.webp"],
       "itinerary": [
         "Start with Chengdu city, teahouse culture and Sichuan food",
         "Plan a panda-themed family day",
@@ -53,7 +53,7 @@
       "meta": "3-5 days | Slow travel | Tea culture",
       "price": "Estimated from SGD 760 / person",
       "description": "A calm Jiangnan route for travelers who like lakes, tea fields and slower premium days.",
-      "images": ["./assets/about-china-collage.png", "./assets/hero-china-journey.png"],
+      "images": ["./assets/about-china-collage.webp", "./assets/hero-china-journey.webp"],
       "itinerary": [
         "Walk around West Lake with a flexible private guide",
         "Visit tea villages and seasonal gardens",
@@ -70,7 +70,7 @@
       "meta": "4-7 days | Beach holiday | Family friendly",
       "price": "Estimated from SGD 920 / person",
       "description": "A warm-weather island plan for easy holidays, beach resorts and slower family pacing.",
-      "images": ["./assets/about-china-collage.png", "./assets/hero-china-journey.png"],
+      "images": ["./assets/about-china-collage.webp", "./assets/hero-china-journey.webp"],
       "itinerary": [
         "Choose Sanya, Haikou or a mixed island route",
         "Match beach resort level with budget and group style",
@@ -87,7 +87,7 @@
       "meta": "5-7 days | Cycling | Outdoor route",
       "price": "Estimated from SGD 1,380 / person",
       "description": "A more distinctive outdoor product with quiet roads, karst scenery, villages and active discovery.",
-      "images": ["./assets/hero-cycling-guizhou.png", "./assets/about-china-collage.png"],
+      "images": ["./assets/hero-cycling-guizhou.webp", "./assets/about-china-collage.webp"],
       "itinerary": [
         "Confirm riding level, bike needs and daily distance",
         "Cycle quiet scenic roads through karst mountains and villages",
