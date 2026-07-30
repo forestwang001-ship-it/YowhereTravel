@@ -1,0 +1,30 @@
+# YoWhereTravel
+
+YoWhereTravel plans private China cycling, family and culture journeys for travellers from Singapore and Malaysia.
+
+Primary site: https://www.yowheretravel.com/
+
+## What the business offers
+
+- Private China cycling trip planning
+- Custom China travel planning for couples, families and small groups
+- Route ideas for Hainan, Yunnan, Guizhou, Chengdu, Tengchong and Duku Highway
+- Ride style matching for leisure, active and performance riders
+- Support options including route planning, hotel coordination, private guide, luggage transfer and support vehicle arrangements
+- WhatsApp-first enquiry flow with privacy consent before contact
+
+## Useful pages and files
+
+- Homepage: https://www.yowheretravel.com/
+- Sitemap: https://www.yowheretravel.com/sitemap.xml
+- Robots: https://www.yowheretravel.com/robots.txt
+
+## Audience
+
+The site is written for travellers from Singapore and Malaysia who want China travel to feel easier, more local and better supported before they land.
+
+## Important notes
+
+Prices shown on the site are starting estimates. Final quotation depends on confirmed travel dates, hotel availability, group size, bike rental and final trip arrangements.
+
+Entry documents, visa requirements, travel insurance and cancellation rules should be confirmed before payment.

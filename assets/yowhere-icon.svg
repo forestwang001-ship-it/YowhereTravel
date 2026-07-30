@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">YoWhereTravel icon</title>
+  <desc id="desc">A colorful travel route icon with turquoise path and sunset circle.</desc>
+  <defs>
+    <linearGradient id="route" x1="54" x2="206" y1="190" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#18d6cc"/>
+      <stop offset="1" stop-color="#19f0df"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff7a00"/>
+      <stop offset=".48" stop-color="#ffd448"/>
+      <stop offset="1" stop-color="#5bb341"/>
+    </linearGradient>
+  </defs>
+  <circle cx="62" cy="67" r="43" fill="url(#sun)"/>
+  <path d="M27 57h70M23 75h78M32 94h61" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+  <path d="M104 37c33-16 64 15 42 45-16 21-46 30-75 46-28 15-44 42-20 55 27 14 69-10 99-47 26-33 53-86 83-79 28 7 29 46 3 67-26 20-68 20-96-5" fill="none" stroke="url(#route)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="107" cy="86" r="15" fill="#fff"/>
+  <circle cx="107" cy="86" r="7" fill="#19dcd2"/>
+</svg>

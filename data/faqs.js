@@ -1,0 +1,17 @@
+window.faqs = [
+  { id: "fitness", q: "How fit do I need to be?", a: "We match the route to your riding level. Leisure rides allow more stops, Active rides suit regular cyclists, and Performance routes are for riders comfortable with longer climbs." },
+  { id: "daily-distance", q: "How far will we ride each day?", a: "Most sample days range from short city rides to longer scenic stages. Final daily distance is confirmed after dates, group profile and hotel locations are planned." },
+  { id: "climbing", q: "How much climbing is involved?", a: "Each route shows an estimated cumulative climb from the demo track. We will replace demo tracks with production GPX or GeoJSON before confirming the final quote." },
+  { id: "beginners", q: "Can beginners join?", a: "Yes, if the selected route and pace fit the group. We usually recommend Yunnan, Chengdu or Hainan for first-time China cycling travellers." },
+  { id: "ebikes", q: "Are e-bikes available?", a: "Bike and e-bike availability depends on city, date and group size. Select bike rental in the planner and we will confirm options before quotation." },
+  { id: "support-vehicle", q: "Is there a support vehicle?", a: "Supported and Premium Private packages can include a private support vehicle. Essential is planned for more independent travellers." },
+  { id: "non-riders", q: "Can non-riding family members join?", a: "Yes. We can plan non-riding time, vehicle support and family-friendly stops where practical." },
+  { id: "customise", q: "Can the itinerary be customised?", a: "Yes. These are starting routes. We adjust pace, hotels, food stops and rest days after understanding your group." },
+  { id: "price-included", q: "What is included in the starting price?", a: "Starting price depends on package. It can include route planning, hotel support, private transfers, guide, support vehicle or luggage transfer depending on selection." },
+  { id: "minimum-group", q: "Is there a minimum group size?", a: "The demo planner supports one or more travellers. Final per-person price may change with group size and hotel level." },
+  { id: "entry-prep", q: "Can you help with China entry preparation?", a: "We can share preparation checklists for entry, payments and travel logistics. Visa or entry approval itself must be handled according to official requirements." },
+  { id: "insurance", q: "What travel insurance is required?", a: "Travel insurance requirements should be confirmed by the business before launch. At minimum, we recommend riders check medical, cycling activity and trip cancellation coverage before paying a deposit." },
+  { id: "privacy", q: "How will my personal information be used?", a: "We use enquiry details only to respond to this travel request unless you separately opt in to future travel updates. Final PDPA wording requires legal review." },
+  { id: "marketing", q: "Will I receive marketing messages?", a: "Only if you choose the separate marketing opt-in. It is not required to send a route enquiry." },
+  { id: "cancellation", q: "What is the cancellation policy?", a: "Cancellation terms depend on dates, hotels and supplier rules. We will confirm terms in the final quotation before payment." },
+];
